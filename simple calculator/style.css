@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 250px;
+}
+
+
+
+
+
+input[type="number"] {
+    width: 80px;
+    padding: 5px;
+    text-align: center;
+}
+#num1{
+    margin-right: 50px;
+}
+
+.buttons {
+    margin: 15px ;
+}
+
+.buttons button {
+    background-color: teal;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result-box {
+    width: 40px;
+    height: 40px;
+    border: 2px solid teal;
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
